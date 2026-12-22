@@ -1,0 +1,6 @@
+# 静态托管 SPA 回退（适用 Netlify / Vercel / Cloudflare Pages 等）
+# 所有 /app/* 前端路由回退到 index.html（vue-router history 模式）
+/app    /index.html   200
+/app/*  /index.html   200
+
+# 其余静态资源走 _headers 里的 Cache-Control 规则
